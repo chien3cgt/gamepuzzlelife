@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Laser
+  - Enemy
+  - ignoreUI
+  - BigGold
+  - SmallGold
+  - Stone
+  - Diamond
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - SliderArea
+  - Water
+  - UI
+  - 
+  - 
+  - 3DUI
+  - Hide
+  - UIRaw
+  - Particles
+  - NotDraggable
+  - Draggable
+  - Star
+  - DoubleClick
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Scene
+    uniqueID: 3390037183
+    locked: 0
+  - name: SceneVFX
+    uniqueID: 2053800401
+    locked: 0
+  - name: SceneTop
+    uniqueID: 1169472753
+    locked: 0
+  - name: CollpasePanel
+    uniqueID: 1433034221
+    locked: 0
+  - name: UI
+    uniqueID: 3027431785
+    locked: 0
